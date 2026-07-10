@@ -59,7 +59,7 @@ const Navigation = () => {
             <Button 
               size="sm" 
               className="bg-primary hover:bg-primary/90 glow"
-              onClick={() => window.open("https://docs.google.com/document/d/1DZXz-zunvtS7_CbNhMCBOfRt6DaBJMj5-9Z6iRY55mM/edit?usp=sharing", "_blank")}
+              onClick={() => window.open("https://drive.google.com/file/d/19mST96o4M-jgU_SxXWHOAnXaiiEZImkR/view?usp=sharing", "_blank")}
             >
               <Download className="h-4 w-4 mr-2" />
               Resume
@@ -97,7 +97,7 @@ const Navigation = () => {
                   size="sm" 
                   className="w-full bg-primary hover:bg-primary/90"
                   onClick={() => {
-                    window.open("https://docs.google.com/document/d/1DZXz-zunvtS7_CbNhMCBOfRt6DaBJMj5-9Z6iRY55mM/edit?usp=sharing", "_blank");
+                    window.open("https://drive.google.com/file/d/19mST96o4M-jgU_SxXWHOAnXaiiEZImkR/view?usp=sharing", "_blank");
                     setIsMobileMenuOpen(false);
                   }}
                 >
